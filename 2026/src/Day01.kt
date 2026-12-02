@@ -18,7 +18,7 @@ private fun getSortedList(): List<Pair<Int, Int>> {
     return numbers.distinct().map { it to numbers.count { no -> no == it } }.sortedByDescending { it.second }
 }
 
-const val INPUT = """198
+private const val INPUT = """198
 944
 269
 461
